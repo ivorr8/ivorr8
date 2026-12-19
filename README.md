@@ -105,7 +105,7 @@ I also use AI coding assistants when writing and refining code.
 </p>
 
 <p align="center">
-<img src="./december.svg" alt="Dec 1–19, 2026 · 30 commits · 2 pull requests opened · 2 repositories created" width="660">
+<img src="./activity-2026.svg" alt="Jan 1 – Dec 19, 2026 · 65 commits · 13 pull requests opened · 9 repositories created" width="740">
 </p>
 
 ---
