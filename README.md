@@ -40,6 +40,14 @@ I build web apps and Telegram bots, connect them to backend services,<br>and use
 <img src="./access.svg" width="680" alt="Access control — Check permissions on the server. Test both allowed and denied requests.">
 </p>
 
+<p align="center">
+<strong>In practice</strong><br>
+</p>
+
+<p align="center">
+<strong>Web platforms</strong> · Course materials, assignments and grading<br><strong>CRM APIs</strong> · Scheduling, subscriptions and payments<br><strong>Commerce</strong> · Catalogs, orders and Telegram notifications
+</p>
+
 ---
 
 <p align="center">
@@ -80,20 +88,30 @@ I also use AI coding assistants when writing and refining code.
 <img src="./chapter4.svg" alt="Education" width="460">
 </p>
 
-<p align="center"><strong>ITMO University</strong> &nbsp; · &nbsp; Software Engineering</p>
+<p align="center"><strong>ITMO University</strong> · Software Engineering<br><sub>C# coursework · Object-oriented design</sub></p>
 
 <p align="center">
-<a href="https://github.com/ivorr8/lab_1"><img src="./rail.svg" width="680" alt="Maglev simulator — Route segments and speed limits View code ↗"></a>
+<img src="./study0.svg" alt="Transport — Trucks and routes, Travel time" width="186"> <img src="./study1.svg" alt="Distribution — Product groups, Allocation rules" width="186"> <img src="./study2.svg" alt="Battle engine — Units and spells, Object builders" width="186">
 </p>
 
 <p align="center">
-<a href="https://github.com/ivorr8/lab_2"><img src="./routing.svg" width="680" alt="Message routing — Recipient groups and priority filters View code ↗"></a>
+<img src="./study3.svg" alt="File system — Directory trees, Path resolution" width="186"> <img src="./study4.svg" alt="Warehouse — Inventory moves, Repositories" width="186"> <img src="./study5.svg" alt="Maglev — Track segments, Speed limits" width="186">
 </p>
 
 ---
 
 <p align="center">
-<img src="./chapter5.svg" alt="Get in touch" width="460">
+<img src="./activity-title.svg" alt="GitHub activity" width="460">
+</p>
+
+<p align="center">
+<img src="./december.svg" alt="Dec 1–19, 2026 · 30 commits · 2 pull requests opened · 2 repositories created" width="660">
+</p>
+
+---
+
+<p align="center">
+<img src="./contact-title.svg" alt="Get in touch" width="460">
 </p>
 
 <p align="center">
