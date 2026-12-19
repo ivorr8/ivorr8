@@ -15,65 +15,29 @@
 </p>
 
 <p align="center">
-I build web applications and AI agents. I’m especially interested in the work between a user action and the result on screen — how an API handles a request, where the data lives and which steps an agent can take on its own.
+<img src="./web.svg" width="186" alt="Full-stack — Web interfaces, FastAPI · SQL"> <img src="./flow.svg" width="186" alt="Automation — Telegram bots, Webhooks · APIs"> <img src="./model.svg" width="186" alt="AI integration — Model APIs, Multi-step agents">
 </p>
 
 <p align="center">
-<strong>Full-stack development</strong><br>I use Python and FastAPI to connect web interfaces to backend services. SQL is my tool for working with the data behind those services.
-</p>
-
-<p align="center">
-<strong>AI integrations</strong><br>I use model APIs to bring AI features into applications. One question I keep coming back to is which parts of a workflow need a model and which can stay in ordinary code.
-</p>
-
-<p align="center">
-<strong>Automation</strong><br>I build agents for repetitive tasks. I’m interested in how to break a longer task into steps and decide where the user should review the result.
+I build web apps and Telegram bots, connect them to backend services,<br>and use AI agents to automate repetitive tasks.
 </p>
 
 ---
 
 <p align="center">
-<img src="./chapter2.svg" alt="Selected work" width="460">
+<img src="./practice.svg" alt="Engineering details" width="460">
 </p>
 
 <p align="center">
-Two C# coursework projects and a JavaScript extension for my editor.
+<strong>API design</strong><br>I use Pydantic schemas to validate requests and ORM models to store data. That separation lets an API return only the fields a client needs.<br><sub>FastAPI · Pydantic · Tortoise ORM</sub>
 </p>
 
 <p align="center">
-<a href="https://github.com/ivorr8/lab_1"><img src="./work1.svg" alt="Maglev simulator" width="680"></a>
+<strong>Shared business logic</strong><br>A browser and a Telegram bot can trigger the same action. I keep the rules in a shared service so both interfaces apply them consistently.<br><sub>Python · Web APIs · Telegram</sub>
 </p>
 
 <p align="center">
-Can a train finish a route without arriving too fast at a station? This C# exercise models a train moving through powered and ordinary track segments. Each segment changes the conditions for the next one.
-</p>
-
-<p align="center">
-<sub>Route composition · Speed limits · Failure cases</sub>
-</p>
-
-<p align="center">
-<a href="https://github.com/ivorr8/lab_2"><img src="./work2.svg" alt="Message routing" width="680"></a>
-</p>
-
-<p align="center">
-This coursework explores how a single message can reach users, archives and notification services. A tricky case is a user who belongs to two recipient groups with different priority filters. How many copies should arrive?
-</p>
-
-<p align="center">
-<sub>Object-oriented design · Filtering · Mocking</sub>
-</p>
-
-<p align="center">
-<a href="https://github.com/ivorr8/hello"><img src="./work3.svg" alt="Editor cleanup" width="680"></a>
-</p>
-
-<p align="center">
-I built a small VS Code extension for a recurring editing task. It removes comments and boilerplate such as <code>return 0</code> from generated snippets. Those lines can matter, so the resulting diff is worth reviewing.
-</p>
-
-<p align="center">
-<sub>JavaScript · VS Code extension API</sub>
+<strong>Access control</strong><br>Hiding a button only changes the interface. I check permissions on the server and use tests to cover requests that should be denied.<br><sub>JavaScript · Server-side checks · Automated tests</sub>
 </p>
 
 ---
@@ -121,8 +85,13 @@ I also use AI coding assistants when writing and refining code.
 </p>
 
 <p align="center">
-My C# coursework focuses on object-oriented design. The train simulator explores how to compose different kinds of route segments. The messaging exercise takes that idea further by combining recipients, filters and formatters.
+<strong>C# coursework · Object-oriented design</strong>
 </p>
+
+<ul>
+<li><a href="https://github.com/ivorr8/lab_1"><strong>Route simulation</strong></a> — Modeling track sections and stations as interchangeable segments. The train’s exit speed on one segment becomes the input to the next.</li>
+<li><a href="https://github.com/ivorr8/lab_2"><strong>Message routing</strong></a> — Exploring composition, priority filters and test doubles. One test case covers a recipient reached through two routes with different filters.</li>
+</ul>
 
 ---
 
