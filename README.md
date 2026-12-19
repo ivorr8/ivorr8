@@ -29,15 +29,15 @@ I build web apps and Telegram bots, connect them to backend services,<br>and use
 </p>
 
 <p align="center">
-<strong>API design</strong><br>I use Pydantic schemas to validate requests and ORM models to store data. That separation lets an API return only the fields a client needs.<br><sub>FastAPI · Pydantic · Tortoise ORM</sub>
+<img src="./api.svg" width="680" alt="API design — Validate incoming requests. Keep storage models separate.">
 </p>
 
 <p align="center">
-<strong>Shared business logic</strong><br>A browser and a Telegram bot can trigger the same action. I keep the rules in a shared service so both interfaces apply them consistently.<br><sub>Python · Web APIs · Telegram</sub>
+<img src="./shared.svg" width="680" alt="Shared services — Web and bot requests follow the same business rules.">
 </p>
 
 <p align="center">
-<strong>Access control</strong><br>Hiding a button only changes the interface. I check permissions on the server and use tests to cover requests that should be denied.<br><sub>JavaScript · Server-side checks · Automated tests</sub>
+<img src="./access.svg" width="680" alt="Access control — Check permissions on the server. Test both allowed and denied requests.">
 </p>
 
 ---
@@ -80,18 +80,15 @@ I also use AI coding assistants when writing and refining code.
 <img src="./chapter4.svg" alt="Education" width="460">
 </p>
 
+<p align="center"><strong>ITMO University</strong> &nbsp; · &nbsp; Software Engineering</p>
+
 <p align="center">
-<strong>ITMO University</strong><br>Software Engineering
+<a href="https://github.com/ivorr8/lab_1"><img src="./rail.svg" width="680" alt="Maglev simulator — Route segments and speed limits View code ↗"></a>
 </p>
 
 <p align="center">
-<strong>C# coursework · Object-oriented design</strong>
+<a href="https://github.com/ivorr8/lab_2"><img src="./routing.svg" width="680" alt="Message routing — Recipient groups and priority filters View code ↗"></a>
 </p>
-
-<ul>
-<li><a href="https://github.com/ivorr8/lab_1"><strong>Route simulation</strong></a> — Modeling track sections and stations as interchangeable segments. The train’s exit speed on one segment becomes the input to the next.</li>
-<li><a href="https://github.com/ivorr8/lab_2"><strong>Message routing</strong></a> — Exploring composition, priority filters and test doubles. One test case covers a recipient reached through two routes with different filters.</li>
-</ul>
 
 ---
 
